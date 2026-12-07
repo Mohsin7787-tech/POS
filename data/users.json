@@ -1,0 +1,14 @@
+[
+  {
+    "role": "Admin",
+    "user_id": "U-01",
+    "username": "admin",
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+  },
+  {
+    "role": "Pharmacist",
+    "user_id": "U-02",
+    "username": "pharmacist",
+    "password_hash": "1c7d7f2a7668a1de0ea8f04a0ce6ff072e14781b052c51ee506a41b05d28b5cb"
+  }
+]

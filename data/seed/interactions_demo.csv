@@ -1,0 +1,4 @@
+salt_a,salt_b,severity,description,recommendation,source
+DEMO_SALT_A,DEMO_SALT_B,MINOR,"DEMO ONLY - placeholder interaction; not clinical data.","DEMO ONLY - replace with pharmacist-reviewed content before use.","DEMO PLACEHOLDER - not a clinical source"
+DEMO_SALT_C,DEMO_SALT_D,MODERATE,"DEMO ONLY - placeholder interaction; not clinical data.","DEMO ONLY - replace with pharmacist-reviewed content before use.","DEMO PLACEHOLDER - not a clinical source"
+DEMO_SALT_E,DEMO_SALT_F,MAJOR,"DEMO ONLY - placeholder interaction; not clinical data.","DEMO ONLY - replace with pharmacist-reviewed content before use.","DEMO PLACEHOLDER - not a clinical source"
